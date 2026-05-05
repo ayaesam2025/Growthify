@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growthify</title>
+
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="font-sans">
+
+<header class="fixed w-full bg-white shadow z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-indigo-900">Growthify</h1>
+
+    <nav class="hidden md:flex gap-6">
+      <a href="#home" class="hover:text-indigo-900 text-gray-600 text-lg">Home</a>
+      <a href="#services" class="hover:text-indigo-900 text-gray-600 text-lg">Services</a>
+      <a href="#why" class="hover:text-indigo-900 text-gray-600 text-lg">Why Us</a>
+      <a href="#contact" class="hover:text-indigo-900 text-gray-600 text-xl ">Contact</a>
+    </nav>
+
+  
+    <button onclick="toggleMenu()" class="md:hidden text-2xl">
+      <i id="menuIcon" class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+ 
+  <div id="mobileMenu" class="hidden flex-col items-center bg-white py-4 md:hidden">
+    <a href="#home" class="py-2">Home</a>
+    <a href="#services" class="py-2">Services</a>
+    <a href="#why" class="py-2">Why Us</a>
+    <a href="#contact" class="py-2">Contact</a>
+  </div>
+</header>
+
+
+<section id="home" class="bg-gray-100 h-screen flex items-center justify-center text-center  from-indigo-500 to-purple-500 text-info px-4">
+  <div>
+    <h1 class="text-4xl md:text-6xl font-bold text-indigo-900">Grow Your Business Online</h1>
+    <p class="mt-4 text-lg md:text-xl py-3 text-gray-500">We help brands scale faster with powerful digital marketing strategies.</p>
+    <a href="#contact" class="mt-6 inline-block bg-indigo-900 text-white px-6 py-3 rounded font-bold hover:scale-105 transition">
+      Start Your Growth
+    </a>
+  </div>
+</section>
+
+
+<section id="services" class="py-8 bg-warning text-center mb-5">
+  <h2 class="text-4xl font-bold mb-20 text-gray-600">Our <span class="text-indigo-900">Services</span></h2>
+
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-4 mb-5">
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <i class="fa-solid fa-hashtag text-3xl text-indigo-600 mb-4"></i>
+      <h3 class="font-bold text-xl">Social Media</h3>
+      <p class="text-gray-600 mt-2">Grow your audience and engagement.</p>
+    </div>
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <i class="fa-solid fa-bullhorn text-3xl text-indigo-600 mb-4"></i>
+      <h3 class="font-bold text-xl">Paid Ads</h3>
+      <p class="text-gray-600 mt-2">Run high-converting campaigns.</p>
+    </div>
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <i class="fa-solid fa-code text-3xl text-indigo-600 mb-4"></i>
+      <h3 class="font-bold text-xl">Web Design</h3>
+      <p class="text-gray-600 mt-2">Modern responsive websites.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="why" class="bg-gray-100 py-10 mt-5 text-center">
+  <h2 class="text-3xl font-bold mb-10 text-gray-600 pb-5">Why  <span class="text-indigo-900">Choose Us</span></h2>
+
+  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-6 px-4">
+
+     <div class="bg-white p-9 rounded-xl shadow ">
+       <h2 class="text-3xl font-bold  pb-2  border-b-4 border-indigo-500 inline-block  ">95%</h2>
+      <h3 class="font-bold text-xl pb-2 py-2">Fast</h3>
+      <p class="text-gray-600 mt-2">Modern responsive websites.</p>
+    </div>
+    <div class="bg-white p-9 rounded-xl shadow ">
+      <h2 class="text-3xl font-bold  pb-2  border-b-4 border-indigo-500 inline-block  ">92%</h2>
+      <h3 class="font-bold pb-2 py-2 text-xl">Results</h3>
+      <p class="text-gray-600">We focus on real growth.</p>
+    </div>
+    <div class="bg-white p-9 rounded-xl shadow ">
+       <h2 class="text-3xl font-bold  pb-2  border-b-4 border-indigo-500 inline-block  ">99%</h2>
+       <h3 class="font-bold text-xl pb-2 py-2">Support</h3>
+       <p class="text-gray-600">Always here to help you.</p>
+    </div>
+   
+
+ 
+  
+  </div>
+</section>
+
+
+<section class="py-10 text-center">
+
+  <h2 class="text-4xl font-bold mb-20 text-gray-600">
+    Our <span class="text-indigo-900">Testimonials</span>
+  </h2>
+
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-4">
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <img src="img/avatar-1.jpg"
+           class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+      <h3 class="font-bold text-xl">Marcus Chen</h3>
+      <p class="text-gray-600 mt-2">"Amazing results!"</p>
+    </div>
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <img src="img/avatar-2.jpg"
+           class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+      <h3 class="font-bold text-xl">Thomas Anderson</h3>
+      <p class="text-gray-600">"Professional team."</p>
+    </div>
+
+    <div class="bg-white p-9 rounded-xl shadow hover:-translate-y-2 transition">
+      <img src="img/avatar-3.jpg"
+           class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+      <h3 class="font-bold text-xl">Thomas Anderson</h3>
+      <p class="text-gray-600">"Highly recommended."</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="py-16 text-center">
+   <h2 class="text-4xl font-bold mb-20 text-gray-600"> <span class="text-indigo-900">Contact</span> US</h2>
+
+  <form id="form" class="max-w-md mx-auto space-y-4">
+    <input class="w-full p-3 border rounded" type="text" placeholder="Name" required>
+    <input class="w-full p-3 border rounded" type="email" placeholder="Email" required>
+    <textarea class="w-full p-3 border rounded" placeholder="Message" required></textarea>
+    <button class="w-full bg-indigo-900 text-white py-3 rounded hover:bg-indigo-700">
+      Send Message
+    </button>
+  </form>
+
+  <p id="msg" class="text-green-500 mt-4 hidden">Message sent successfully!</p>
+</section>
+
+
+<footer class="bg-gray-800 text-white text-center py-5 text-lg">
+
+  <p>© 2026 Growthify</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
